@@ -18,7 +18,7 @@ export default defineConfig({
     preserveModulesRoot: 'src',
     sourcemap: true,
   },
-  plugins: [visualizer({ output: 'stats.html' })],
+  plugins: [visualizer({ filename: 'stats.html' })],
   external(id) {
     if (id.startsWith('.') || path.isAbsolute(id)) return false;
     if (id.startsWith('@/')) return false;
